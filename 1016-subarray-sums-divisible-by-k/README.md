@@ -16,7 +16,7 @@ A sum is divisible by `k` when its remainder after division by `k` is zero.
 
 ### Example 1
 
-```python
+```python   
 Input: nums = [4, 5, 0, -2, -3, 1], k = 5
 Output: 7
 ```
